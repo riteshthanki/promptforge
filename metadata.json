@@ -1,0 +1,8 @@
+{
+  "name": "PromptForge.ai",
+  "description": "A professional AI prompt engineering workspace designed to craft, refine, and organize high-performance prompts. 100% Free and powered by Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
